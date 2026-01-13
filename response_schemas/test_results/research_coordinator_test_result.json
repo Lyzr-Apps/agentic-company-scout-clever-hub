@@ -1,0 +1,119 @@
+{
+  "agent_name": "Research Coordinator",
+  "agent_id": "6965defbc77a63c0bd4b5223",
+  "test_message": "Find similar companies and contacts for Stripe",
+  "expected_purpose": "manager",
+  "timestamp": "2026-01-13T06:01:00.108680",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "input_company": "Stripe",
+      "industry": "Online Payments and Fintech",
+      "discovery_summary": "Found 13 companies in the online payments and fintech industry that are similar to Stripe.",
+      "companies_with_contacts": [
+        {
+          "company_name": "PayPal",
+          "description": "A widely used online payment system that allows users to make payments and money transfers securely over the internet.",
+          "website": "https://www.paypal.com",
+          "contacts": [],
+          "contact_count": 0
+        },
+        {
+          "company_name": "Square",
+          "description": "A financial services and mobile payment company that offers point-of-sale software and hardware.",
+          "website": "https://squareup.com",
+          "contacts": [],
+          "contact_count": 0
+        },
+        {
+          "company_name": "Adyen",
+          "description": "A global payment company that provides a modern end-to-end infrastructure connecting directly to Visa, Mastercard, and others.",
+          "website": "https://www.adyen.com",
+          "contacts": [],
+          "contact_count": 0
+        },
+        {
+          "company_name": "Braintree",
+          "description": "A full-stack payment platform that makes it easy for businesses to accept, process, and split payments.",
+          "website": "https://www.braintreepayments.com",
+          "contacts": [],
+          "contact_count": 0
+        },
+        {
+          "company_name": "Authorize.Net",
+          "description": "A payment gateway service provider that allows merchants to accept credit card and electronic check payments through their website.",
+          "website": "https://www.authorize.net",
+          "contacts": [],
+          "contact_count": 0
+        },
+        {
+          "company_name": "WePay",
+          "description": "A payment service provider that focuses on enabling platform businesses to integrate payment acceptance into their applications.",
+          "website": "https://www.wepay.com",
+          "contacts": [],
+          "contact_count": 0
+        },
+        {
+          "company_name": "Revolut",
+          "description": "A financial technology company that offers banking services, including currency exchange and cryptocurrency trading.",
+          "website": "https://www.revolut.com",
+          "contacts": [],
+          "contact_count": 0
+        },
+        {
+          "company_name": "Klarna",
+          "description": "A Swedish payment service provider that allows shoppers to buy now and pay later, facilitating online purchases for e-commerce.",
+          "website": "https://www.klarna.com",
+          "contacts": [],
+          "contact_count": 0
+        },
+        {
+          "company_name": "Zelle",
+          "description": "A digital payments network that allows users to send money directly between bank accounts using just an email or phone number.",
+          "website": "https://www.zellepay.com",
+          "contacts": [],
+          "contact_count": 0
+        },
+        {
+          "company_name": "Wise (formerly TransferWise)",
+          "description": "An international money transfer service that allows users to send money abroad at lower costs compared to banks.",
+          "website": "https://wise.com",
+          "contacts": [],
+          "contact_count": 0
+        },
+        {
+          "company_name": "Shopify Payments",
+          "description": "An integrated payment processor that allows Shopify store owners to accept payments directly through their platform.",
+          "website": "https://www.shopify.com/payments",
+          "contacts": [],
+          "contact_count": 0
+        },
+        {
+          "company_name": "Worldpay",
+          "description": "A global payment processing company that provides payment services for merchants and acquirers across multiple channels.",
+          "website": "https://www.worldpay.com",
+          "contacts": [],
+          "contact_count": 0
+        },
+        {
+          "company_name": "SumUp",
+          "description": "A mobile point-of-sale payment provider that enables small businesses to accept card payments with their smartphones or tablets.",
+          "website": "https://sumup.com",
+          "contacts": [],
+          "contact_count": 0
+        }
+      ],
+      "total_companies": 13,
+      "total_contacts": 0,
+      "excel_ready": true,
+      "workflow_summary": "Discovered 13 companies similar to Stripe in the online payments and fintech industry. No contact data could be enriched due to a connectivity issue with the Apollo API. All results are structured and Excel-ready."
+    },
+    "metadata": {
+      "agent_name": "Research Coordinator",
+      "timestamp": "2024-06-13T22:13:52Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"input_company\": \"Stripe\",\n    \"industry\": \"Online Payments and Fintech\",\n    \"discovery_summary\": \"Found 13 companies in the online payments and fintech industry that are similar to Stripe.\",\n    \"companies_with_contacts\": [\n      {\n        \"company_name\": \"PayPal\",\n        \"description\": \"A widely used online payment system that allows users to make payments and money transfers securely over the internet.\",\n        \"website\": \"https://www.paypal.com\",\n        \"contacts\": [],\n        \"contact_count\": 0\n      },\n      {\n        \"company_name\": \"Square\",\n        \"description\": \"A financial services and mobile payment company that offers point-of-sale software and hardware.\",\n        \"website\": \"https://squareup.com\",\n        \"contacts\": [],\n        \"contact_count\": 0\n      },\n      {\n        \"company_name\": \"Adyen\",\n        \"description\": \"A global payment company that provides a modern end-to-end infrastructure connecting directly to Visa, Mastercard, and others.\",\n        \"website\": \"https://www.adyen.com\",\n        \"contacts\": [],\n        \"contact_count\": 0\n      },\n      {\n        \"company_name\": \"Braintree\",\n        \"description\": \"A full-stack payment platform that makes it easy for businesses to accept, process, and split payments.\",\n        \"website\": \"https://www.braintreepayments.com\",\n        \"contacts\": [],\n        \"contact_count\": 0\n      },\n      {\n        \"company_name\": \"Authorize.Net\",\n        \"description\": \"A payment gateway service provider that allows merchants to accept credit card and electronic check payments through their website.\",\n        \"website\": \"https://www.authorize.net\",\n        \"contacts\": [],\n        \"contact_count\": 0\n      },\n      {\n        \"company_name\": \"WePay\",\n        \"description\": \"A payment service provider that focuses on enabling platform businesses to integrate payment acceptance into their applications.\",\n        \"website\": \"https://www.wepay.com\",\n        \"contacts\": [],\n        \"contact_count\": 0\n      },\n      {\n        \"company_name\": \"Revolut\",\n        \"description\": \"A financial technology company that offers banking services, including currency exchange and cryptocurrency trading.\",\n        \"website\": \"https://www.revolut.com\",\n        \"contacts\": [],\n        \"contact_count\": 0\n      },\n      {\n        \"company_name\": \"Klarna\",\n        \"description\": \"A Swedish payment service provider that allows shoppers to buy now and pay later, facilitating online purchases for e-commerce.\",\n        \"website\": \"https://www.klarna.com\",\n        \"contacts\": [],\n        \"contact_count\": 0\n      },\n      {\n        \"company_name\": \"Zelle\",\n        \"description\": \"A digital payments network that allows users to send money directly between bank accounts using just an email or phone number.\",\n        \"website\": \"https://www.zellepay.com\",\n        \"contacts\": [],\n        \"contact_count\": 0\n      },\n      {\n        \"company_name\": \"Wise (formerly TransferWise)\",\n        \"description\": \"An international money transfer service that allows users to send money abroad at lower costs compared to banks.\",\n        \"website\": \"https://wise.com\",\n        \"contacts\": [],\n        \"contact_count\": 0\n      },\n      {\n        \"company_name\": \"Shopify Payments\",\n        \"description\": \"An integrated payment processor that allows Shopify store owners to accept payments directly through their platform.\",\n        \"website\": \"https://www.shopify.com/payments\",\n        \"contacts\": [],\n        \"contact_count\": 0\n      },\n      {\n        \"company_name\": \"Worldpay\",\n        \"description\": \"A global payment processing company that provides payment services for merchants and acquirers across multiple channels.\",\n        \"website\": \"https://www.worldpay.com\",\n        \"contacts\": [],\n        \"contact_count\": 0\n      },\n      {\n        \"company_name\": \"SumUp\",\n        \"description\": \"A mobile point-of-sale payment provider that enables small businesses to accept card payments with their smartphones or tablets.\",\n        \"website\": \"https://sumup.com\",\n        \"contacts\": [],\n        \"contact_count\": 0\n      }\n    ],\n    \"total_companies\": 13,\n    \"total_contacts\": 0,\n    \"excel_ready\": true,\n    \"workflow_summary\": \"Discovered 13 companies similar to Stripe in the online payments and fintech industry. No contact data could be enriched due to a connectivity issue with the Apollo API. All results are structured and Excel-ready.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Research Coordinator\",\n    \"timestamp\": \"2024-06-13T22:13:52Z\"\n  }\n}"
+}

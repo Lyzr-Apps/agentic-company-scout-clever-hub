@@ -1,0 +1,90 @@
+{
+  "agent_name": "Company Discovery Agent",
+  "agent_id": "6965deb6c831c63e265e098f",
+  "test_message": "Find similar companies to Stripe in the fintech/payments space",
+  "expected_purpose": "research",
+  "timestamp": "2026-01-13T05:59:53.517702",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "input_company": "Stripe",
+      "industry": "Fintech/Payments",
+      "similar_companies": [
+        {
+          "name": "PayPal",
+          "description": "Global online payment system allowing users to make payments and transfer money.",
+          "website": "https://www.paypal.com"
+        },
+        {
+          "name": "Square",
+          "description": "Financial services and mobile payment company providing merchant services.",
+          "website": "https://squareup.com"
+        },
+        {
+          "name": "Adyen",
+          "description": "Global payment company offering a modern end-to-end payment solution.",
+          "website": "https://www.adyen.com"
+        },
+        {
+          "name": "Braintree",
+          "description": "Full-stack payment platform that makes it easy to accept, process, and split payments.",
+          "website": "https://www.braintreepayments.com"
+        },
+        {
+          "name": "Shopify Payments",
+          "description": "Integrated payment processing feature offered by Shopify for e-commerce stores.",
+          "website": "https://www.shopify.com/payment-processing"
+        },
+        {
+          "name": "Authorize.Net",
+          "description": "Payment gateway service provider enabling merchants to accept credit card and electronic check payments.",
+          "website": "https://www.authorize.net"
+        },
+        {
+          "name": "Venmo",
+          "description": "Mobile payment service that allows users to transfer money to others using a mobile app.",
+          "website": "https://venmo.com"
+        },
+        {
+          "name": "Dwolla",
+          "description": "API platform for bank transfers, enabling businesses to send and receive money electronically.",
+          "website": "https://www.dwolla.com"
+        },
+        {
+          "name": "WorldPay",
+          "description": "Payment processing company providing services for small and large businesses.",
+          "website": "https://www.worldpay.com"
+        },
+        {
+          "name": "Revolut",
+          "description": "Financial technology company offering banking services including international money transfers.",
+          "website": "https://www.revolut.com"
+        },
+        {
+          "name": "Zelle",
+          "description": "Digital payments network allowing users to send money directly between bank accounts.",
+          "website": "https://www.zellepay.com"
+        },
+        {
+          "name": "Klarna",
+          "description": "Payment solution providing buy now, pay later services for online shoppers.",
+          "website": "https://www.klarna.com"
+        },
+        {
+          "name": "TransferWise (now Wise)",
+          "description": "Low-cost international money transfer service with transparent fees.",
+          "website": "https://wise.com"
+        }
+      ],
+      "total_count": 13,
+      "search_summary": "Identified 13 companies operating within the fintech/payments sector similar to Stripe."
+    },
+    "metadata": {
+      "agent_name": "Company Discovery Agent",
+      "timestamp": "2023-10-13T10:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"input_company\": \"Stripe\",\n    \"industry\": \"Fintech/Payments\",\n    \"similar_companies\": [\n      {\n        \"name\": \"PayPal\",\n        \"description\": \"Global online payment system allowing users to make payments and transfer money.\",\n        \"website\": \"https://www.paypal.com\"\n      },\n      {\n        \"name\": \"Square\",\n        \"description\": \"Financial services and mobile payment company providing merchant services.\",\n        \"website\": \"https://squareup.com\"\n      },\n      {\n        \"name\": \"Adyen\",\n        \"description\": \"Global payment company offering a modern end-to-end payment solution.\",\n        \"website\": \"https://www.adyen.com\"\n      },\n      {\n        \"name\": \"Braintree\",\n        \"description\": \"Full-stack payment platform that makes it easy to accept, process, and split payments.\",\n        \"website\": \"https://www.braintreepayments.com\"\n      },\n      {\n        \"name\": \"Shopify Payments\",\n        \"description\": \"Integrated payment processing feature offered by Shopify for e-commerce stores.\",\n        \"website\": \"https://www.shopify.com/payment-processing\"\n      },\n      {\n        \"name\": \"Authorize.Net\",\n        \"description\": \"Payment gateway service provider enabling merchants to accept credit card and electronic check payments.\",\n        \"website\": \"https://www.authorize.net\"\n      },\n      {\n        \"name\": \"Venmo\",\n        \"description\": \"Mobile payment service that allows users to transfer money to others using a mobile app.\",\n        \"website\": \"https://venmo.com\"\n      },\n      {\n        \"name\": \"Dwolla\",\n        \"description\": \"API platform for bank transfers, enabling businesses to send and receive money electronically.\",\n        \"website\": \"https://www.dwolla.com\"\n      },\n      {\n        \"name\": \"WorldPay\",\n        \"description\": \"Payment processing company providing services for small and large businesses.\",\n        \"website\": \"https://www.worldpay.com\"\n      },\n      {\n        \"name\": \"Revolut\",\n        \"description\": \"Financial technology company offering banking services including international money transfers.\",\n        \"website\": \"https://www.revolut.com\"\n      },\n      {\n        \"name\": \"Zelle\",\n        \"description\": \"Digital payments network allowing users to send money directly between bank accounts.\",\n        \"website\": \"https://www.zellepay.com\"\n      },\n      {\n        \"name\": \"Klarna\",\n        \"description\": \"Payment solution providing buy now, pay later services for online shoppers.\",\n        \"website\": \"https://www.klarna.com\"\n      },\n      {\n        \"name\": \"TransferWise (now Wise)\",\n        \"description\": \"Low-cost international money transfer service with transparent fees.\",\n        \"website\": \"https://wise.com\"\n      }\n    ],\n    \"total_count\": 13,\n    \"search_summary\": \"Identified 13 companies operating within the fintech/payments sector similar to Stripe.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Company Discovery Agent\",\n    \"timestamp\": \"2023-10-13T10:00:00Z\"\n  }\n}"
+}

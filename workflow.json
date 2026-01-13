@@ -1,0 +1,122 @@
+{
+  "workflow_id": "competitive_intelligence_contact_finder",
+  "workflow_name": "Competitive Intelligence & Contact Finder",
+  "description": "Discovers similar companies and enriches them with contact information for competitive intelligence",
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "Company Input",
+      "nodeCategory": "input",
+      "position": { "x": 100, "y": 200 }
+    },
+    {
+      "id": "research_coordinator",
+      "type": "Agent",
+      "label": "Research Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "6965defbc77a63c0bd4b5223",
+      "agent_name": "Research Coordinator",
+      "agent_type": "manager",
+      "position": { "x": 400, "y": 200 }
+    },
+    {
+      "id": "company_discovery",
+      "type": "Agent",
+      "label": "Company Discovery Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6965deb6c831c63e265e098f",
+      "agent_name": "Company Discovery Agent",
+      "agent_type": "sub_agent",
+      "position": { "x": 700, "y": 100 }
+    },
+    {
+      "id": "contact_enrichment",
+      "type": "Agent",
+      "label": "Contact Enrichment Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6965dedcc77a63c0bd4b5218",
+      "agent_name": "Contact Enrichment Agent",
+      "agent_type": "sub_agent",
+      "position": { "x": 700, "y": 300 }
+    },
+    {
+      "id": "final_output",
+      "type": "Output",
+      "label": "Structured Results",
+      "nodeCategory": "end",
+      "position": { "x": 1000, "y": 200 }
+    }
+  ],
+  "edges": [
+    {
+      "source": "user_input",
+      "target": "research_coordinator",
+      "label": "Company Name"
+    },
+    {
+      "source": "research_coordinator",
+      "target": "company_discovery",
+      "label": "Discover Similar Companies"
+    },
+    {
+      "source": "research_coordinator",
+      "target": "contact_enrichment",
+      "label": "Enrich with Contacts"
+    },
+    {
+      "source": "company_discovery",
+      "target": "final_output",
+      "label": "Company Data"
+    },
+    {
+      "source": "contact_enrichment",
+      "target": "final_output",
+      "label": "Contact Data"
+    }
+  ],
+  "agents": [
+    {
+      "agent_id": "6965defbc77a63c0bd4b5223",
+      "name": "Research Coordinator",
+      "type": "manager",
+      "description": "Coordinates company discovery and contact enrichment workflow, aggregates results into structured Excel-ready format",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": [
+        "6965deb6c831c63e265e098f",
+        "6965dedcc77a63c0bd4b5218"
+      ]
+    },
+    {
+      "agent_id": "6965deb6c831c63e265e098f",
+      "name": "Company Discovery Agent",
+      "type": "sub_agent",
+      "description": "Searches the web to find 10-15 similar companies in the same industry/genre based on the input company, returns company names, descriptions, and websites",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.2,
+      "top_p": 1
+    },
+    {
+      "agent_id": "6965dedcc77a63c0bd4b5218",
+      "name": "Contact Enrichment Agent",
+      "type": "sub_agent",
+      "description": "Takes discovered companies and retrieves contact information including key personnel, emails, phone numbers, and LinkedIn profiles using Apollo",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "tools": ["apollo"]
+    }
+  ],
+  "trigger": {
+    "type": "button",
+    "label": "Find Similar Companies & Contacts",
+    "location": "Main Screen"
+  },
+  "output_format": "excel_ready_json",
+  "created_at": "2026-01-13T10:00:00Z"
+}

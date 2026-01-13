@@ -1,0 +1,42 @@
+{
+  "agent_name": "Contact Enrichment Agent",
+  "agent_id": "6965dedcc77a63c0bd4b5218",
+  "test_message": "Find contact information for the following companies: PayPal, Square, Adyen",
+  "expected_purpose": "research",
+  "timestamp": "2026-01-13T06:00:00.975047",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "enriched_companies": [
+        {
+          "company_name": "PayPal",
+          "website": "https://www.paypal.com",
+          "contacts": [],
+          "total_contacts": 0
+        },
+        {
+          "company_name": "Square",
+          "website": "https://www.squareup.com",
+          "contacts": [],
+          "total_contacts": 0
+        },
+        {
+          "company_name": "Adyen",
+          "website": "https://www.adyen.com",
+          "contacts": [],
+          "total_contacts": 0
+        }
+      ],
+      "total_companies_processed": 3,
+      "total_contacts_found": 0,
+      "enrichment_summary": "No contact information could be retrieved from Apollo for PayPal, Square, or Adyen."
+    },
+    "metadata": {
+      "agent_name": "Contact Enrichment Agent",
+      "timestamp": "2024-06-13T13:34:21Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"enriched_companies\": [\n      {\n        \"company_name\": \"PayPal\",\n        \"website\": \"https://www.paypal.com\",\n        \"contacts\": [],\n        \"total_contacts\": 0\n      },\n      {\n        \"company_name\": \"Square\",\n        \"website\": \"https://www.squareup.com\",\n        \"contacts\": [],\n        \"total_contacts\": 0\n      },\n      {\n        \"company_name\": \"Adyen\",\n        \"website\": \"https://www.adyen.com\",\n        \"contacts\": [],\n        \"total_contacts\": 0\n      }\n    ],\n    \"total_companies_processed\": 3,\n    \"total_contacts_found\": 0,\n    \"enrichment_summary\": \"No contact information could be retrieved from Apollo for PayPal, Square, or Adyen.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Contact Enrichment Agent\",\n    \"timestamp\": \"2024-06-13T13:34:21Z\"\n  }\n}"
+}

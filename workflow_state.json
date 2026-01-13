@@ -1,0 +1,40 @@
+{
+  "workflow_id": "competitive_intelligence_contact_finder",
+  "status": "complete",
+  "created_at": "2026-01-13T10:00:00Z",
+  "agents_created": [
+    {
+      "agent_id": "6965deb6c831c63e265e098f",
+      "name": "Company Discovery Agent",
+      "type": "sub_agent",
+      "status": "created",
+      "schema_saved": true
+    },
+    {
+      "agent_id": "6965dedcc77a63c0bd4b5218",
+      "name": "Contact Enrichment Agent",
+      "type": "sub_agent",
+      "status": "created",
+      "schema_saved": true
+    },
+    {
+      "agent_id": "6965defbc77a63c0bd4b5223",
+      "name": "Research Coordinator",
+      "type": "manager",
+      "status": "created",
+      "schema_saved": true,
+      "manages": [
+        "6965deb6c831c63e265e098f",
+        "6965dedcc77a63c0bd4b5218"
+      ]
+    }
+  ],
+  "total_agents": 3,
+  "workflow_structure": "manager_with_subagents",
+  "main_agent_id": "6965defbc77a63c0bd4b5223",
+  "response_schemas": [
+    "response_schemas/company_discovery_agent_response.json",
+    "response_schemas/contact_enrichment_agent_response.json",
+    "response_schemas/research_coordinator_response.json"
+  ]
+}
